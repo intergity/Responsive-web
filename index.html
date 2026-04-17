@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gudang Kupi WiFi Zone - Banda Aceh</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <i class="fas fa-coffee"></i>
+            <span>Gudang Kupi WiFi</span>
+        </div>
+        <div class="header-content">
+            <div class="location">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>📍 Gudang Kupi, Banda Aceh</span>
+            </div>
+            <div class="status">
+                <span class="status-indicator online"></span>
+                <span>Online</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>☕ Gudang Kupi WiFi Zone</h1>
+            <p>Nikmati kopi enak sambil internetan gratis dan kencang di Gudang Kupi Banda Aceh.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToWiFi()">
+                    <i class="fas fa-copy"></i> Password
+                </button>
+            </div>
+        </div>
+        <div class="hero-signal">
+            <div class="signal-bars">
+                <div class="bar bar1"></div>
+                <div class="bar bar2"></div>
+                <div class="bar bar3"></div>
+                <div class="bar bar4 active"></div>
+            </div>
+            <div class="speed">200 Mbps</div>
+        </div>
+    </div>
+</section>
+
+<section class="wifi-card">
+    <div class="container">
+        <h2 class="card-title">📶 Password WiFi Gudang Kupi</h2>
+        <div class="name-grid">
+            <div class="name-card" data-region="GudangKupi 2.4G">
+                <div class="name-header">
+                    <i class="fas fa-coffee"></i>
+                    <h3>GudangKupi 2.4G</h3>
+                    <div class="status-indicator online"></div>
+                </div>
+                <div class="network-info">
+                    <div class="password-section">
+                        <span class="password" id="passwordGudangKupi 2.4G">nutrisari</span>
+                        <button class="copy-btn" onclick="copyPassword('passwordGudangKupi 2.4G')" title="Copy Password">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="name-card" data-region="GudangKupi 5G">
+                <div class="name-header">
+                    <i class="fas fa-chair"></i>
+                    <h3>GudangKupi 5G</h3>
+                    <div class="status-indicator online"></div>
+                </div>
+                <div class="network-info">
+                    <div class="password-section">
+                        <span class="password" id="passwordGudangKupi 5G">kopihitam</span>
+                        <button class="copy-btn" onclick="copyPassword('passwordGudangKupi 5G')" title="Copy Password">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="name-card" data-region="GudangKupi 6G">
+                <div class="name-header">
+                    <i class="fas fa-umbrella-beach"></i>
+                    <h3>GudangKupi 6G</h3>
+                    <div class="status-indicator online"></div>
+                </div>
+                <div class="network-info">
+                    <div class="password-section">
+                        <span class="password" id="passwordGudangKupi 6G">capuccino</span>
+                        <button class="copy-btn" onclick="copyPassword('passwordGudangKupi 6G')" title="Copy Password">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Kenapa Pilih Gudang Kupi WiFi?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Super Kencang</h3>
+                <p>200 Mbps download, cocok streaming 4K & gaming</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-infinity"></i>
+                </div>
+                <h3>Tanpa Batas</h3>
+                <p>Unlimited data & waktu, internetan sepuasnya</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <h3>Kopi Enak</h3>
+                <p>Nikmati kopi Aceh terbaik sambil online</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="locations">
+    <div class="container">
+        <h2 class="section-title">📅 Jam Operasional</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h4>Buka Setiap Hari</h4>
+                <p>24 Jam</p>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-map-pin"></i>
+                <h4>Lokasi</h4>
+                <p>Gudang Kupi, Jl. Prada Utama No.9e, Peurada, Kec. Syiah Kuala, Kota Banda Aceh<br>Banda Aceh, Aceh</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <p>☕ <strong>Gudang Kupi WiFi Zone</strong> - Banda Aceh Aceh<br>
+            Nikmati kopi, internetan, bersantai. Selamat datang! 🇮🇩</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
